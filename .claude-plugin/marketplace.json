@@ -10,7 +10,7 @@
       "name": "porter-facebook-ads",
       "displayName": "Facebook Ads by Porter Metrics",
       "source": "./",
-      "version": "0.2.5",
+      "version": "0.2.6",
       "description": "Create, manage, analyze and optimize Facebook Ads and Instagram Ads campaigns in Claude through Porter Metrics. Create and edit Meta Ads campaigns, ad sets, ads, audiences, lead forms and automated rules. Change campaign settings, pause or activate campaigns, and manage audience targeting. Analyze and report on ad spend, impressions, reach, frequency, clicks, CTR, CPC, CPM, conversions, purchases, CPA and ROAS by campaign, ad set and ad. Audit account performance, detect creative fatigue, identify wasted ad spend and find opportunities to optimize your advertising budget. Build interactive dashboards, generate shareable reports and export data to Google Sheets or BigQuery. New campaigns are created paused for your review and approval.",
       "category": "marketing",
       "tags": [
